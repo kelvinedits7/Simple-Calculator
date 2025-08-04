@@ -1,0 +1,1 @@
+This is a basic Python program that performs addition, subtraction, multiplication, or division on multiple numbers entered by the user. The user is asked to enter a list of numbers, and then choose the type of operation to perform.
